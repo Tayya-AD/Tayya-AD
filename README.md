@@ -75,13 +75,13 @@ Current Goal: Mastering Containerization & Cloud
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Tayya-AD&theme=prussian&show_icons=true&hide_border=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=Tayya-AD&theme=tokyonight&show_icons=true&hide_border=true&count_private=true"
     height="180"
     width="45%"
     alt="GitHub statistics for Tayya-AD"
   >
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tayya-AD&theme=prussian&show_icons=true&hide_border=true&layout=compact"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tayya-AD&theme=tokyonight&show_icons=true&hide_border=true&layout=compact"
     width="40%"
     height="180"
     alt="Most used programming languages"
